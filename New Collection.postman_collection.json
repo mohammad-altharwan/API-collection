@@ -1,0 +1,35 @@
+{
+	"info": {
+		"_postman_id": "bbb8e8dd-d34e-4c55-992f-e90a3cef8001",
+		"name": "New Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24053613",
+		"_collection_link": "https://lively-meteor-234481.postman.co/workspace/sumaya-2~2b70b422-55b2-4700-82b2-71d8ccb2de37/collection/24053613-bbb8e8dd-d34e-4c55-992f-e90a3cef8001?action=share&source=collection_link&creator=24053613"
+	},
+	"item": [
+		{
+			"name": "get book by id",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "add new book",
+			"request": {
+				"method": "POST",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "delete the book",
+			"request": {
+				"method": "DELETE",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
